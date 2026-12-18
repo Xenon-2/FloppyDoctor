@@ -1,3 +1,12 @@
+> **Disclaimer & Trademark Notice:** FloppyDoctor & FloppyLab is a completely independent project. It is **not affiliated with, endorsed by, or connected to** KryoFlux (Software Preservation Society), SuperCard Pro (Jim Drew), Greaseweazle (Keir Fraser), HxC Floppy Emulator (Jean-François Del Nero), or WinUAE. All firmware and software components are written **100% from scratch** based solely on publicly available protocol specifications and documentation for interoperability and preservation purposes. All product names, file extensions, and trademarks belong to their respective owners.
+>
+> **Avviso di Indipendenza e Marchi:** FloppyDoctor & FloppyLab è un progetto completamente indipendente e **non è affiliato, approvato o collegato** a KryoFlux (Software Preservation Society), SuperCard Pro, Greaseweazle, HxC Floppy Emulator o WinUAE. Tutto il codice firmware e software è stato scritto **interamente da zero** facendo esclusivo riferimento alle specifiche dei protocolli pubblicate sul web, ai soli fini di interoperabilità e preservazione. Tutti i nomi di prodotti e i marchi citati appartengono ai rispettivi proprietari.
+
+
+Documents:
+- 👉 **[Read the Technical Deep-Dive: .UFF Format, Batch Conversion & 10-Generation Regeneration Benchmarks](docs/ARCHITECTURE_AND_TESTS.md)**
+- 👉 **[Hardware Wiring & Pinout Guide (RP2350 ↔ 34-Pin Floppy)](docs/WIRING_PINOUT.md)**
+
 # FloppyDoctor & FloppyLab (RP2350 Edition)
 
 **[English](#english) | [Italiano](#italiano)**
@@ -75,3 +84,5 @@ Puoi costruire l'hardware, testare i tuoi drive e verificare il corretto funzion
 Il software, il firmware e le istruzioni di cablaggio sono forniti **"così come sono" ("AS-IS")**, senza alcuna garanzia esplicita o implicita di funzionamento o idoneità a scopi specifici.
 
 L'utente assembla autonomamente l'hardware e ne verifica il corretto funzionamento tramite il tool gratuito `FloppyDoctor Tester` (`provisioner.uf2`) prima di richiedere l'attivazione. Il contributo una tantum sblocca l'esecuzione permanente del firmware cifrato sul singolo chip RP2350 certificato e include gli eventuali aggiornamenti futuri, **senza alcun obbligo di assistenza tecnica individuale o manutenzione personalizzata**.
+
+
