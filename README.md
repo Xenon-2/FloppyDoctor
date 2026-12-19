@@ -1,13 +1,13 @@
-> **Disclaimer & Trademark Notice:** FloppyDoctor & FloppyLab is a completely independent project. It is **not affiliated with, endorsed by, or connected to** KryoFlux (Software Preservation Society), SuperCard Pro (Jim Drew), Greaseweazle (Keir Fraser), HxC Floppy Emulator (Jean-François Del Nero), or WinUAE. All firmware and software components are written **100% from scratch** based solely on publicly available protocol specifications and documentation for interoperability and preservation purposes. All product names, file extensions, and trademarks belong to their respective owners.
+> **Disclaimer & Trademark Notice:** FloppyDoctor is a completely independent project. It is **not affiliated with, endorsed by, or connected to** KryoFlux (Software Preservation Society), SuperCard Pro (Jim Drew), Greaseweazle (Keir Fraser), HxC Floppy Emulator (Jean-François Del Nero), or WinUAE. All firmware and software components are written **100% from scratch** based solely on publicly available protocol specifications and documentation for interoperability and preservation purposes. All product names, file extensions, and trademarks belong to their respective owners.
 >
-> **Avviso di Indipendenza e Marchi:** FloppyDoctor & FloppyLab è un progetto completamente indipendente e **non è affiliato, approvato o collegato** a KryoFlux (Software Preservation Society), SuperCard Pro, Greaseweazle, HxC Floppy Emulator o WinUAE. Tutto il codice firmware e software è stato scritto **interamente da zero** facendo esclusivo riferimento alle specifiche dei protocolli pubblicate sul web, ai soli fini di interoperabilità e preservazione. Tutti i nomi di prodotti e i marchi citati appartengono ai rispettivi proprietari.
+> **Avviso di Indipendenza e Marchi:** FloppyDoctor è un progetto completamente indipendente e **non è affiliato, approvato o collegato** a KryoFlux (Software Preservation Society), SuperCard Pro, Greaseweazle, HxC Floppy Emulator o WinUAE. Tutto il codice firmware e software è stato scritto **interamente da zero** facendo esclusivo riferimento alle specifiche dei protocolli pubblicate sul web, ai soli fini di interoperabilità e preservazione. Tutti i nomi di prodotti e i marchi citati appartengono ai rispettivi proprietari.
 
 
 Documents:
 - 👉 **[Read the Technical Deep-Dive: .UFF Format, Batch Conversion & 10-Generation Regeneration Benchmarks](docs/ARCHITECTURE_AND_TESTS.md)**
 - 👉 **[Hardware Wiring & Pinout Guide (RP2350 ↔ 34-Pin Floppy)](docs/WIRING_PINOUT.md)**
 
-# FloppyDoctor & FloppyLab (RP2350 Edition)
+# FloppyDoctor  (RP2350 Edition)
 
 **[English](#english) | [Italiano](#italiano)**
 
@@ -16,7 +16,7 @@ Documents:
 <a name="english"></a>
 ## 🇬🇧 English
 
-**FloppyDoctor & FloppyLab** is a deterministic, hardware-accurate magnetic flux preservation, diagnostics, and disk restoration suite powered by the **Raspberry Pi RP2350** (Pico 2 @ 150 MHz, 6.67 ns timing resolution).
+**FloppyDoctor** is a deterministic, hardware-accurate magnetic flux preservation, diagnostics, and disk restoration suite powered by the **Raspberry Pi RP2350** (Pico 2 @ 150 MHz, 6.67 ns timing resolution).
 
 Designed with a **component-less** hardware architecture (just 15 direct solder connections between any RP2350 board and a standard 34-pin floppy edge connector), it combines a surgical visual flux microscope (**FloppyLab**) with a lossless, RPM-normalized archival engine (**FloppyDoctor** and the **Universal Flux Format `.UFF`**).
 
@@ -53,7 +53,7 @@ The user independently builds the hardware and validates its operation using the
 <a name="italiano"></a>
 ## 🇮🇹 Italiano
 
-**FloppyDoctor & FloppyLab** è una suite deterministica per la preservazione del flusso magnetico, la diagnostica meccanica/elettrica e il ripristino di floppy disk, basata su microcontrollore **Raspberry Pi RP2350** (Pico 2 @ 150 MHz, risoluzione 6.67 ns).
+**FloppyDoctor** è una suite deterministica per la preservazione del flusso magnetico, la diagnostica meccanica/elettrica e il ripristino di floppy disk, basata su microcontrollore **Raspberry Pi RP2350** (Pico 2 @ 150 MHz, risoluzione 6.67 ns).
 
 Progettato con un'architettura hardware **"component-less"** (sono sufficienti 15 saldature dirette tra una qualsiasi scheda RP2350 e un connettore floppy standard a 34 pin), unisce un microscopio visivo dei flussi magnetici (**FloppyLab**) a un motore di archiviazione lossless normalizzato sugli RPM (**FloppyDoctor** e il formato **Universal Flux Format `.UFF`**).
 
