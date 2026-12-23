@@ -1,0 +1,26 @@
+FloppyDoctor (RP2350 Edition) - Community Edition License
+Copyright (c) 2026 Xenon-2. All Rights Reserved.
+
+1. Grant of License
+Permission is hereby granted, free of charge, to download and use the compiled
+FloppyDoctor Community Edition (CE) software, firmware binaries (.uf2), and
+documentation solely for personal, non-commercial floppy disk preservation,
+diagnostics, and interoperability purposes.
+
+2. Restrictions
+Except as expressly permitted by applicable law, you may not:
+- redistribute, sublicense, rent, lease, or sell the software or firmware;
+- reverse engineer, decompile, disassemble, or attempt to extract protected
+  algorithms or firmware keys;
+- remove or alter copyright, trademark, or independence notices.
+
+3. Separate Editions
+Pro and Enterprise editions, if released, are governed by their own separate
+license terms.
+
+4. Disclaimer of Warranty ("AS-IS")
+THE SOFTWARE, FIRMWARE, AND HARDWARE WIRING DOCUMENTATION ARE PROVIDED "AS IS",
+WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO
+THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES,
+OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE, FIRMWARE, OR HARDWARE.
