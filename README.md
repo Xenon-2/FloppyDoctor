@@ -26,7 +26,11 @@
 
 ![FloppyDoctor Hardware and Drive Tester](docs/floppydoctor_tester.png)
 
-5. Launch `FloppyDoctor_CE_XX.exe` to archive disks to `.UFF`, regenerate `.UFF` images losslessly, or export `.UFF` to `.SCP`.
+5. Run the **full disk write and verify test**, which writes a special MFM floppy disk that you can inspect on a PC with the **HxD** hex editor and verify that it matches `docs/floppy_disk_test_dos_dd.png`.
+
+![Special MFM test disk verified in HxD](docs/floppy_disk_test_dos_dd.png)
+
+6. Launch `FloppyDoctor_CE_XX.exe` to archive disks to `.UFF`, regenerate `.UFF` images losslessly, or export `.UFF` to `.SCP`.
 
 ![FloppyDoctor CE Hardware Control Console](docs/console_read.png)
 
@@ -43,12 +47,16 @@
 
 Additional screenshots and technical benchmarks (including 10-generation tests, `.UFF` vs. `.RAW` comparisons, and CE vs. Pro details) are available in [`docs/`](docs/) and [`docs/ARCHITECTURE_AND_TESTS.md`](docs/ARCHITECTURE_AND_TESTS.md).
 
-## Acknowledgments
 
-Thanks to RobSmith for FloppyBridge / DrawBridge inspiration and emulator driver interoperability.
+## Questions & Community Discussion
 
-## Disclaimer & License ("AS-IS")
+For technical or operational questions, please open a thread in the repository's **GitHub Discussions** tab (`Q&A` category).
 
-All product names, logos, and trademarks mentioned in this repository belong to their respective owners and are used strictly for identification and compatibility purposes. Third-party protocol compatibility modes are provided independently without endorsement.
+## Acknowledgments, Disclaimers & License ("AS-IS")
 
-This hardware guide, firmware, and Community Edition software are provided **"AS-IS"**, without warranty of any kind. You build, power, and connect hardware to your drives and computers at your own risk.
+* **WinUAE Driver Acknowledgments:** Special thanks to **RobSmith** for **[FloppyBridge for FloppyDoctor](docs/floppybridge.png)**, which inspired the WinUAE driver integration. The WinUAE driver can mount `.UFF`, `.FFF`, and `.MFF` images and run protected floppy disks.
+* **Disclaimer & Trademark Notice:** FloppyDoctor is a completely independent project. It is **not affiliated with, endorsed by, or connected to** KryoFlux (Software Preservation Society), SuperCard Pro (Jim Drew), Greaseweazle (Keir Fraser), HxC Floppy Emulator (Jean-François Del Nero), or WinUAE. All firmware and software components are written **100% from scratch** based solely on publicly available protocol specifications and documentation for interoperability and preservation purposes. KryoFlux support is strictly limited to importing standard `.raw` stream files. All product names, file extensions, and trademarks belong to their respective owners.
+* **Third-Party Protocol Modes Notice (`RealFloppy` Menu):** FloppyDoctor offers compatibility modes for other hardware/software protocols (accessible via the `RealFloppy` menu) strictly as a convenience and **is not intended to be a certified replacement** for those original boards or software tools. Users are free to use them at their own discretion, with **no express or implied guarantee** that these protocol implementations conform to the originals, as all firmware and software code has been written completely from scratch.
+* **License ("AS-IS"):** The software, firmware, and hardware wiring instructions are provided **"AS-IS"**, without warranty of any kind, express or implied, including but not limited to fitness for a particular purpose or compatibility with specific vintage drives. Users independently build the hardware and validate its operation using the free `FloppyDoctor_Tester.exe` (`floppydoctor_provisioner.uf2`). All software and firmware components are provided with **no obligation of individual technical support or custom maintenance**.
+
+
