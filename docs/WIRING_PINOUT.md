@@ -1,5 +1,12 @@
 # Hardware Wiring & Pinout Guide (RP2350 ↔ 34-Pin Floppy)
 
+> [!WARNING]
+> **Important power supply notice!**
+> Power the **RP2350** from the same power supply used for the floppy drive ( must be 5.0 volts ).
+
+> To prevent back-powering and parasitic currents, modify the USB cable by cutting the positive (`+5V` / red) wire while leaving `D+`, `D-`, and `GND` connected.
+
+
 **[English](#english) | [Italiano](#italiano)** | **[⬅️ Back to Main README](../README.md)**
 
 ---
@@ -32,7 +39,6 @@ Notice how cleanly the GPIOs map sequentially from **`GP14` down to `GP0`** dire
 | **15** | `GP0` | `IDC Pin 34` | `READY_PIN` | Input | Drive Ready signal (`/RDY`, used on native Amiga 3.5" drives) |
 | **GND** | `GND` | `Odd Pins (1–33)` | `COMMON_GND` | Common | Common Ground reference (connect to any odd IDC pin, e.g., Pin 15 or 19) |
 
-> 📸 *[Placeholder: Insert high-resolution wiring diagram / photo of the soldered RP2350 board here — e.g. `![RP2350 Wiring Diagram](images/wiring_diagram.png)`]*
 
 ---
 
@@ -76,7 +82,6 @@ La mappatura segue un ordine lineare da **`GP14` a scendere fino a `GP0`** diret
 | **15** | `GP0` | `IDC Pin 34` | `READY_PIN` | Input | Segnale Drive Ready (`/RDY`, usato sui drive Amiga 3.5" nativi) |
 | **GND** | `GND` | `Pin Dispari (1–33)` | `COMMON_GND` | Comune | Massa comune (collegare a qualsiasi pin IDC dispari, es. Pin 15 o 19) |
 
-> 📸 *[Segnaposto: Inserisci qui lo schema elettrico / foto delle saldature sulla scheda RP2350 — es. `![Schema Cablaggio RP2350](images/wiring_diagram.png)`]*
 
 ---
 
