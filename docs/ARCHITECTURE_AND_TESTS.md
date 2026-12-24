@@ -58,7 +58,7 @@ To empirically verify signal restoration, a controlled physical write/read loop 
 | **Physical Signal Behavior** | **Cumulative analog generational loss:** each pass compounds spindle RPM drift, magnetic hysteresis, head noise, and phase jitter. | **Zero-drift digital clock regeneration:** each pass re-locks flux intervals to adaptive grid nodes and closes the 300 RPM timing ring. |
 | **Independent HxC Analysis** | **Severe Signal Degradation:** By Generation 3, timing bands smear across bitcell thresholds, causing heavy dispersion and read instability. | **Superior to Baseline Original:** Even after **10 full physical write/read generations**, resulting flux bands in HxC are sharper and cleaner than the initial baseline `.SCP`. |
 
-> 📸 *[Placeholder: Insert HxC Flux Analyzer side-by-side comparison & FloppyLab Polar Map / Scatter Plot screenshots here — e.g. `![FloppyLab Microscope](images/floppylab_microscope.png)`]*
+
 
 ---
 
