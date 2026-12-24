@@ -7,15 +7,18 @@
 DiY guide:
 - **[Hardware Wiring & Pinout Guide (RP2350 <-> 34-Pin Floppy)](docs/WIRING_PINOUT.md)**
 - **[My personal DIY system](docs/board.png)**
-- **[Windows application to check your DIY system](docs/floppydoctor_tester.png)**
-  
-Once done launch "Full disk write and verify test" this will write a DD floppy disk that you can verify on a pc.
+- **[Windows application "Floppydoctor_tester.exe" to check your DIY system](docs/floppydoctor_tester.png)**
 
-Check the content with this image - **[Floppy data to verify on a pc](docs/floppy_disk_test_dos_dd.png)**
+Steps:<br>
+ 1- Build your system.<br>
+ 2- Upload "floppydoctor_provisioner.uf2", this firmware is not written on Flash, after reboot disappears.<br>
+ 3- Execute "Floppydoctor_tester.exe"<br>
+ 4- Launch "Full disk write and verify test" this will write a DD floppy disk that you can verify on a pc.<br>
+ 5- Read the floppy disk with an editor like HXD and compare the content and verify with  **[Written floppy](docs/floppy_disk_test_dos_dd.png)**<br>
 
-If is ok then you have finished, put Rp2350 on bootsel mode and paste "floppydoctor_CE_21.uf2" on your device. 
+If is ok then your system is fully working, put Rp2350 on "bootsel" mode and paste "floppydoctor_CE_XX.uf2" on your device. <br>
 
-Now you are ready to use FloppyDoctor.
+Now you are ready to use FloppyDoctor.<br>
 
 Documents:  
 - **[Read the Technical Deep-Dive: .UFF Format, Batch Conversion & 10-Generation Regeneration Benchmarks](docs/ARCHITECTURE_AND_TESTS.md)**
