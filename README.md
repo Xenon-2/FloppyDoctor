@@ -6,6 +6,7 @@
 
 DiY guide:
 - **[Hardware Wiring & Pinout Guide (RP2350 <-> 34-Pin Floppy)](docs/WIRING_PINOUT.md)**
+- **[My personal DIY system](docs/board.png)**
 - **[Windows application to check your DIY system](docs/floppydoctor_tester.png)**
   
 Once done launch "Full disk write and verify test" this will write a DD floppy disk that you can verify on a pc.
