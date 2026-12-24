@@ -1,5 +1,5 @@
 # Hardware Wiring & Pinout Guide (RP2350 ↔ 34-Pin Floppy)
-
+**[⬅️ Back to Main README](../README.md)**
 > [!WARNING]
 > **Important power supply notice!**
 > Power the **RP2350** from the same power supply used for the floppy drive ( must be 5.0 volts ).
