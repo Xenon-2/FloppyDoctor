@@ -23,7 +23,7 @@ Now you are ready to use FloppyDoctor.<br>
 
 Documents:  
 - **[Read the Technical Deep-Dive: .UFF Format, Batch Conversion & 10-Generation Regeneration Benchmarks](docs/ARCHITECTURE_AND_TESTS.md)**
-- **[Hardware Wiring & Pinout Guide (RP2350 <-> 34-Pin Floppy)](docs/WIRING_PINOUT.md)**
+
 
 
 # FloppyDoctor (RP2350 DIY Device)
