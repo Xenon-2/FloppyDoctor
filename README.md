@@ -4,8 +4,19 @@
 >
 > **WinUAE Driver Acknowledgments:** Special thanks to **RobSmith (`rbsmith`)** for **FloppyBridge**, which inspired the WinUAE driver integration in FloppyDoctor.
 
-Documents:
+DiY guide:
+- **[Hardware Wiring & Pinout Guide (RP2350 <-> 34-Pin Floppy)](docs/WIRING_PINOUT.md)**
 - **[Windows application to check your DIY system](docs/floppydoctor_tester.png)**
+  
+Once done launch "Full disk write and verify test" this will write a DD floppy disk that you can verify on a pc.
+
+Check the content with this image - **[Floppy data to verify on a pc](docs/floppy_disk_test_dos_dd.png)**
+
+If is ok then you have finished, put Rp2350 on bootsel mode and paste "floppydoctor_CE_21.uf2" on your device. 
+
+Now you are ready to use FloppyDoctor.
+
+Documents:  
 - **[Read the Technical Deep-Dive: .UFF Format, Batch Conversion & 10-Generation Regeneration Benchmarks](docs/ARCHITECTURE_AND_TESTS.md)**
 - **[Hardware Wiring & Pinout Guide (RP2350 <-> 34-Pin Floppy)](docs/WIRING_PINOUT.md)**
 
