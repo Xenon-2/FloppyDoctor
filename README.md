@@ -1,47 +1,44 @@
-> **Disclaimer & Trademark Notice:** FloppyDoctor is a completely independent project. It is **not affiliated with, endorsed by, or connected to** KryoFlux (Software Preservation Society), SuperCard Pro (Jim Drew), Greaseweazle (Keir Fraser), HxC Floppy Emulator (Jean-François Del Nero), or WinUAE. All firmware and software components are written **100% from scratch** based solely on publicly available protocol specifications and documentation for interoperability and preservation purposes. KryoFlux support is strictly limited to importing standard `.raw` stream files. All product names, file extensions, and trademarks belong to their respective owners.
->
-> **Third-Party Protocol Modes Notice (`RealFloppy` Menu):** FloppyDoctor offers compatibility modes for other hardware/software protocols (accessible via the `RealFloppy` menu) strictly as a convenience and **is not intended to be a certified replacement** for those original boards or software tools. Users are free to use them at their own discretion, with **no express or implied guarantee** that these protocol implementations conform to the originals, as all firmware and software code has been written completely from scratch.
->
-> **WinUAE Driver Acknowledgments:** Special thanks to **RobSmith** for **[FloppyBridge for FloppyDoctor](docs/floppybridge.png)**  which inspired the WinUAE driver integration.<br>
-> **WinUAE Driver is able to mount .UFF, .FFF, .MFF images and also runs protected floppy disks**  
-
-Goals:<br>
-1-Build own DIY project, also for newbies, only 15 solders on big pins.<br>
-2-Very fast to build, RP2350 board, floppy connector and power supply ( can also be used the one from a pc).<br>
-3-Inexpensive components.<br>
-4-Specific software provided to test the system integrity.<br>
-5-No compatibility issues, system is closed. No one can create .UFF images. In the same time you can always rollback exporting .UFF to .SCP<br>
-6-Windows app to operate the device without line commands.<br>
-
-DiY guide:
-- **[Hardware Wiring & Pinout Guide (RP2350 <-> 34-Pin Floppy)](docs/WIRING_PINOUT.md)**
-- **[My personal DIY system](docs/board.png)**
-- **[Windows application "Floppydoctor_tester.exe" to check your DIY system](docs/floppydoctor_tester.png)**
-
-Steps:<br>
- 1- Build your system.<br>
- 2- Upload "floppydoctor_provisioner.uf2", this firmware is not written on Flash, after reboot disappears.<br>
- 3- Execute "Floppydoctor_tester.exe"<br>
- 4- Launch "Full disk write and verify test" this will write a DD floppy disk that you can verify on a pc.<br>
- 5- Read the floppy disk with an editor like HXD and compare the content and verify with  **[Written floppy](docs/floppy_disk_test_dos_dd.png)**<br>
-
-If it is ok then your system is fully working, put Rp2350 on "bootsel" mode and paste "floppydoctor_CE_XX.uf2" on your device. <br>
-
-Now you are ready to use FloppyDoctor with the application fFloppydoctor_CE_xx.exe ( see pictures in docs folder ).<br>
-
-Documents:  
-- **[Read the Technical Deep-Dive: .UFF Format, Batch Conversion & 10-Generation Regeneration Benchmarks](docs/ARCHITECTURE_AND_TESTS.md)**
-
-
-
 # FloppyDoctor (RP2350 DIY Device)
 
-**FloppyDoctor** is a deterministic, hardware-accurate magnetic flux preservation, diagnostics, and disk restoration suite powered by the **Raspberry Pi RP2350** (Running @ 150 MHz, 6.67 ns timing resolution).
+**FloppyDoctor** is a deterministic, hardware-accurate magnetic flux preservation, diagnostics, and disk restoration suite powered by the **Raspberry Pi RP2350** (running at 150 MHz, 6.67 ns timing resolution).
 
 Designed with a **component-less** hardware architecture (just 15 direct solder connections between any RP2350 board and a standard 34-pin floppy edge connector), it combines a surgical visual flux microscope (**FloppyLab**) with a **lossless, RPM-normalized archival engine** (**FloppyDoctor** and the **Universal Flux Format `.UFF`**) that operates as a **deterministic magnetic signal repeater**.
 
+## Goals
+
+1. **Beginner-friendly DIY build:** Only 15 solder joints on large pins.
+2. **Fast assembly:** Requires only an RP2350 board, a 34-pin floppy connector, and a power supply (a standard PC power supply can also be used).
+3. **Inexpensive components:** No custom PCBs or external level shifters required.
+4. **Built-in hardware verification:** Includes dedicated test software to verify system integrity before regular use.
+5. **Controlled format integrity with free rollback:** `.UFF` creation is restricted to FloppyDoctor to guarantee format consistency, while exporting `.UFF` back to standard `.SCP` is always available for free.
+6. **Desktop GUI:** Windows application to operate the device without command-line tools.
+
+## DIY Build & Quick Start
+
+### Guides & Resources
+
+* **[Hardware Wiring & Pinout Guide (RP2350 <-> 34-Pin Floppy)](docs/WIRING_PINOUT.md)**
+* **[Reference DIY Build Photo](docs/board.png)**
+* **[Windows Verification Tool (`FloppyDoctor_Tester.exe`)](docs/floppydoctor_tester.png)**
+* **[Technical Deep-Dive: `.UFF` Format, Batch Conversion & 10-Generation Regeneration Benchmarks](docs/ARCHITECTURE_AND_TESTS.md)**
+
+> [!WARNING]
+> **Important power supply notice!**
+> Power the **RP2350** from the same power supply used for the floppy drive. To prevent back-powering and parasitic currents, modify the USB cable by cutting the positive (`+5V` / red) wire while leaving `D+`, `D-`, and `GND` connected.
+
+### Setup & Verification Steps
+
+1. Assemble the hardware following the **[Hardware Wiring & Pinout Guide](docs/WIRING_PINOUT.md)**.
+2. Put the RP2350 into `BOOTSEL` mode and copy `floppydoctor_provisioner.uf2` onto the drive. This firmware runs in RAM only and is cleared after reboot.
+3. Run `FloppyDoctor_Tester.exe` on Windows.
+4. Launch **Full disk write and verify test**. This writes a DD floppy disk that you can read back on a PC.
+5. Inspect the floppy disk with a hex editor such as HxD and compare its contents against the **[reference written floppy image](docs/floppy_disk_test_dos_dd.png)**.
+6. Once verified, put the RP2350 into `BOOTSEL` mode again and copy `floppydoctor_CE_XX.uf2` onto the device.
+7. Launch `FloppyDoctor_CE_XX.exe` to start using FloppyDoctor (see screenshots in the `docs` folder).
+
 ## Key Features
-* **Component-Less RP2350 Controller:** Works with any RP2350 board (REV >= 3). No external level shifters or complex PCBs required—just 15 GPIO wires.
+
+* **Component-Less RP2350 Controller:** Works with any RP2350 board (`REV >= 3`). No external level shifters or complex PCBs required—just 15 GPIO wires.
 * **150 MHz Flux Acquisition & Deterministic Regeneration:** 6.67 ns hardware sampling resolution with zero-drift closed-ring RPM normalization.
 * **True Lossless Regeneration (Physical & Image Import):** Every acquisition—whether captured directly from a **physical floppy disk** or imported from an **existing legacy image** (`.SCP`, `.RAW`, `.HFE`, `.WOZ`, `.IPF`)—passes through the same adaptive mathematical engine (`ComputeAdaptiveGrid`), eliminating spindle speed drift, motor jitter, and head alignment noise while keeping copy protections 100% intact.
 * **Zero Generational Loss (10-Generation Verified Repeatability):** Unlike raw flux copiers that accumulate analog noise on every write/read pass, FloppyDoctor re-locks flux intervals to adaptive grid nodes and closes the 300 RPM timing ring at every boundary—guaranteeing identical, pristine signal quality even after **10 consecutive physical write/read generations**.
@@ -55,6 +52,7 @@ Designed with a **component-less** hardware architecture (just 15 direct solder 
   * **WinUAE Integration:** Native `FloppyBridge` DLL (inspired by **RobSmith / `rbsmith`**) for direct, zero-latency boot from physical floppy disks (including protected originals).
 
 ## Lossless Signal Repeatability: 10-Generation Physical Stress Test
+
 Traditional raw flux tools (`.SCP` / Greaseweazle) behave like analog tape duplicators: each physical write/read cycle compounds spindle RPM variance, magnetic hysteresis, and phase jitter. **FloppyDoctor acts as a deterministic digital signal repeater**, actively restoring degraded media instead of replicating analog imperfections *(independently verified via HxC Floppy Emulator visual flux analysis)*:
 
 | Benchmark Metric | Raw Flux Loop (`.SCP` / Greaseweazle) | Regenerated Loop (`.UFF` / FloppyDoctor) |
@@ -64,9 +62,12 @@ Traditional raw flux tools (`.SCP` / Greaseweazle) behave like analog tape dupli
 | **Signal Behavior** | Cumulative analog loss: RPM drift and phase jitter compound at every pass | **Zero-drift digital regeneration**: adaptive grid re-lock + 300 RPM closed timing ring |
 | **Independent HxC Analysis** | **Severe Signal Degradation:** By Generation 3, timing bands smear across bitcell thresholds with heavy read instability | **Superior to Baseline Original:** Even after **10 full physical generations**, flux bands remain sharper and cleaner than the initial baseline `.SCP` |
 
+Full methodology and benchmark logs are documented in **[`docs/ARCHITECTURE_AND_TESTS.md`](docs/ARCHITECTURE_AND_TESTS.md)**.
+
 ## CE V2.1 Release Notes: Per-Track Turn Duration Telemetry & High-Density Long Tracks
 
 ### Why `.IPF` Imports Need Real-Signal Awareness
+
 Logical preservation images such as `.IPF` reconstruct track bitstreams using nominal bitcell timing rather than physical spindle constraints. When a game packs extra bits into each revolution (for example, Factor 5 or Digital Illusions custom formats), multiplying bit counts by nominal `2.0 us` bitcells produces a logical turn duration longer than a physical 300 RPM revolution (`200.00 ms`).
 
 During conversion to `.UFF`, FloppyDoctor CE V2.1 logs the measured revolution duration and equivalent RPM for every track (`Txx.y | turn duration: ... ms (equiv. ... RPM)`) while keeping the `.UFF` archive strictly lossless and its binary header frozen. In the public CE V2.1 UI, proportional turn-duration rescaling (`Fix turn duration` / target RPM) is kept disabled and hidden by default so timing-sensitive protections are never altered unexpectedly, while remaining available in the engine (`RescaleCyclesToTargetTurn` with safety guards excluding tracks within `+/-0.5 ms` of target and multi-revolution/empty tracks above `1.30x` target duration, such as `400.00 ms` tracks) for internal and Pro/Enterprise builds.
@@ -81,6 +82,7 @@ During conversion to `.UFF`, FloppyDoctor CE V2.1 logs the measured revolution d
 | **Turrican 2** | `221.85-221.89 ms` (`T00-T79`), `400.00 ms` (`T80-T83`) | `270.41-270.45 RPM` / `150.00 RPM` | ~10% denser tracks (`43,570` pulses on `T01.0`, `10,017` bytes at 3 bit/symbol); boots cleanly on real Amiga and WinUAE once fitted to a 300 RPM turn. |
 
 ### Building a Repeatable 3-Symbol Master for Compacted Long Tracks (`3 - Range Table`)
+
 When re-capturing a physical floppy whose DD transitions were compacted by ~10% to fit inside a 300 RPM revolution (`~3.61 / 5.41 / 7.21 us` instead of `4.00 / 6.00 / 8.00 us`), a fixed `250 ns` grid splits each peak across multiple adjacent bins (`15` dictionary symbols on `T01.0`, growing wider on subsequent physical copies).
 
 Selecting **`3 - Range Table`** in FloppyDoctor collapses each transition cloud directly back onto its clean `2 : 3 : 4` cluster center with zero random walk across generations:
@@ -94,16 +96,20 @@ Selecting **`3 - Range Table`** in FloppyDoctor collapses each transition cloud 
 
 Pulses above `8500 ns` remain untouched. On `Turrican 2` (`Track 1 - Side 0`), this produces a clean 3-symbol master (`2 bit/symbol`, `7,573` bytes vs. `10,017` bytes from the raw `.IPF` import, preserving the exact `56.30% / 32.71% / 10.99%` symbol ratios) that boots reliably on real Amiga hardware.
 
-## Why `.UFF`? Unmatched Archival Compression (Zero Lock-In)
+## Why `.UFF`? Archival Compression Without Lock-In
+
 Raw flux dumps consume massive amounts of storage, making large-scale preservation expensive and slow. **`.UFF` reduces file sizes by over 95% while preserving copy protections intact**, and you can export your `.UFF` files back to standard `.SCP` at any time—**completely free**.
 
 | Benchmark Reference (*Zak McKracken* `zakmckrk_de`) | File Size (Single Disk) | Space Saved | 20,000-Disk Archive Footprint |
-| :--- | :---: | :---: | :---: |
+| :--- | :---: | :---: | :--- |
 | **Original KryoFlux Stream (`.RAW`)** | 33,681,843 bytes (~33.7 MB) | — | **~673.6 GB** |
 | **`.UFF` (Protected + Non-Standard Pulses)** | **1,562,883 bytes (~1.56 MB)** | **95.36%** (~1/21) | **~31.3 GB** *(saves >642 GB)* |
 | **`.UFF` (Protected + Standard Pulses)** | **727,957 bytes (~728 KB)** | **97.84%** (~1/46) | **~14.5 GB** *(saves >659 GB)* |
 
+See **[`docs/ARCHITECTURE_AND_TESTS.md`](docs/ARCHITECTURE_AND_TESTS.md)** for full archive benchmark details.
+
 ## Standard / CE (Free Forever) vs. Pro / Enterprise Edition
+
 To ensure anyone can test the `.UFF` format, convert large archives safely, and operate their RP2350 hardware without barriers, **all core reading, writing, and conversion features are 100% free with no expiration**:
 
 | Feature / Module | Standard / CE (Free) | Pro / Enterprise Edition |
@@ -119,9 +125,12 @@ To ensure anyone can test the `.UFF` format, convert large archives safely, and 
 | **Deep Flux Inspector & Scoped Track Repair** | Pro Only | Included |
 
 ## Questions & Community Discussion
+
 For technical or operational questions, please open a thread in the repository's **GitHub Discussions** tab (`Q&A` or `General` category).
 
-## Disclaimer & License ("AS-IS")
-The software, firmware, and hardware wiring instructions are provided **"AS-IS"**, without warranty of any kind, express or implied, including but not limited to fitness for a particular purpose or compatibility with specific vintage drives.
+## Acknowledgments, Disclaimers & License ("AS-IS")
 
-The user independently builds the hardware and validates its operation using the free `FloppyDoctor Tester` (`provisioner.uf2`). All software and firmware components are provided with **no obligation of individual technical support or custom maintenance**.
+* **WinUAE Driver Acknowledgments:** Special thanks to **RobSmith** for **[FloppyBridge for FloppyDoctor](docs/floppybridge.png)**, which inspired the WinUAE driver integration. The WinUAE driver can mount `.UFF`, `.FFF`, and `.MFF` images and run protected floppy disks.
+* **Disclaimer & Trademark Notice:** FloppyDoctor is a completely independent project. It is **not affiliated with, endorsed by, or connected to** KryoFlux (Software Preservation Society), SuperCard Pro (Jim Drew), Greaseweazle (Keir Fraser), HxC Floppy Emulator (Jean-François Del Nero), or WinUAE. All firmware and software components are written **100% from scratch** based solely on publicly available protocol specifications and documentation for interoperability and preservation purposes. KryoFlux support is strictly limited to importing standard `.raw` stream files. All product names, file extensions, and trademarks belong to their respective owners.
+* **Third-Party Protocol Modes Notice (`RealFloppy` Menu):** FloppyDoctor offers compatibility modes for other hardware/software protocols (accessible via the `RealFloppy` menu) strictly as a convenience and **is not intended to be a certified replacement** for those original boards or software tools. Users are free to use them at their own discretion, with **no express or implied guarantee** that these protocol implementations conform to the originals, as all firmware and software code has been written completely from scratch.
+* **License ("AS-IS"):** The software, firmware, and hardware wiring instructions are provided **"AS-IS"**, without warranty of any kind, express or implied, including but not limited to fitness for a particular purpose or compatibility with specific vintage drives. Users independently build the hardware and validate its operation using the free `FloppyDoctor_Tester.exe` (`floppydoctor_provisioner.uf2`). All software and firmware components are provided with **no obligation of individual technical support or custom maintenance**.
