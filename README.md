@@ -5,12 +5,14 @@
 > **WinUAE Driver Acknowledgments:** Special thanks to **RobSmith (`rbsmith`)** for **FloppyBridge**, which inspired the WinUAE driver integration in FloppyDoctor.
 
 Documents:
+- **[Windows application to check your DIY system](docs/floppydoctor_tester.png)**
 - **[Read the Technical Deep-Dive: .UFF Format, Batch Conversion & 10-Generation Regeneration Benchmarks](docs/ARCHITECTURE_AND_TESTS.md)**
 - **[Hardware Wiring & Pinout Guide (RP2350 <-> 34-Pin Floppy)](docs/WIRING_PINOUT.md)**
 
-# FloppyDoctor (RP2350 Edition)
 
-**FloppyDoctor** is a deterministic, hardware-accurate magnetic flux preservation, diagnostics, and disk restoration suite powered by the **Raspberry Pi RP2350** (Pico 2 @ 150 MHz, 6.67 ns timing resolution).
+# FloppyDoctor (RP2350 DIY Device)
+
+**FloppyDoctor** is a deterministic, hardware-accurate magnetic flux preservation, diagnostics, and disk restoration suite powered by the **Raspberry Pi RP2350** (Running @ 150 MHz, 6.67 ns timing resolution).
 
 Designed with a **component-less** hardware architecture (just 15 direct solder connections between any RP2350 board and a standard 34-pin floppy edge connector), it combines a surgical visual flux microscope (**FloppyLab**) with a **lossless, RPM-normalized archival engine** (**FloppyDoctor** and the **Universal Flux Format `.UFF`**) that operates as a **deterministic magnetic signal repeater**.
 
