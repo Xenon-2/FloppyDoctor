@@ -5,6 +5,14 @@
 > **WinUAE Driver Acknowledgments:** Special thanks to **RobSmith** for **[FloppyBridge for FloppyDoctor](docs/floppybridge.png)**  which inspired the WinUAE driver integration.<br>
 > **WinUAE Driver is able to mount .UFF, .FFF, .MFF images and also runs protected floppy disks**  
 
+Goals:<br>
+1-Build own DIY project, also for newbies, only 15 solders on big pins.<br>
+2-Very fast to build, RP2350 board, floppy connector and power supply ( can also be used the one from a pc).<br>
+3-Inexpensive components.<br>
+4-Specific software provided to test the system integrity.<br>
+5-No compatibility issues, system is closed. No one can create .UFF images. In the same time you can always rollback exporting .UFF to .SCP<br>
+6-Windows app to operate the device without line commands.<br>
+
 DiY guide:
 - **[Hardware Wiring & Pinout Guide (RP2350 <-> 34-Pin Floppy)](docs/WIRING_PINOUT.md)**
 - **[My personal DIY system](docs/board.png)**
