@@ -2,7 +2,8 @@
 >
 > **Third-Party Protocol Modes Notice (`RealFloppy` Menu):** FloppyDoctor offers compatibility modes for other hardware/software protocols (accessible via the `RealFloppy` menu) strictly as a convenience and **is not intended to be a certified replacement** for those original boards or software tools. Users are free to use them at their own discretion, with **no express or implied guarantee** that these protocol implementations conform to the originals, as all firmware and software code has been written completely from scratch.
 >
-> **WinUAE Driver Acknowledgments:** Special thanks to **RobSmith** for **FloppyBridge**, which inspired the WinUAE driver integration in FloppyDoctor.
+> **WinUAE Driver Acknowledgments:** Special thanks to **RobSmith** for **[FloppyBridge for FloppyDoctor](docs/floppybridge.png)**  which inspired the WinUAE driver integration.<br>
+> **WinUAE Driver is able to mount .UFF, .FFF, .MFF images and also protected floppy disks**  
 
 DiY guide:
 - **[Hardware Wiring & Pinout Guide (RP2350 <-> 34-Pin Floppy)](docs/WIRING_PINOUT.md)**
