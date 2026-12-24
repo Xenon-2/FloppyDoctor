@@ -27,8 +27,6 @@ The **`.UFF` (Universal Flux Format)** operates directly in the **normalized mag
 | **Storage Efficiency** | Very large (multi-megabyte raw dumps) | Compact (~900 KB – 1.1 MB) | **Ultra-Compact** (2/3/4-bit local dictionary entropy packing) |
 | **Data Integrity** | Global file checksum only (or none) | Per-record CRC32 | **Dual-Layer CRC32** (Global Header + Per-Track Decoded Payload) + Stream Cipher |
 
-> 📸 *[Placeholder: Insert screenshot of `.UFF` file size comparison & CRC32 audit report here — e.g. `![UFF Compression](images/uff_compression.png)`]*
-
 ---
 
 ### 2. Single & Mass Batch Conversion Engine (`BatchConvertForm`)
@@ -37,7 +35,6 @@ FloppyDoctor includes an end-to-end normalization engine designed to consolidate
 * **Supported Input Formats:** `.SCP`, KryoFlux `.RAW` sets, HxC `.HFE`, Apple `.WOZ`, SPS `.IPF`, `.FFF`, `.MFF`, and standard sector images.
 * **Recursive Directory Scanning:** Automatically traverses entire folder trees, normalizing every disk through the shared mathematical engine (`ComputeAdaptiveGrid`).
 
-> 📸 *[Placeholder: Insert screenshot of the Batch Conversion interface & Audit Log here — e.g. `![Batch Converter](images/batch_converter.png)`]*
 
 ---
 
@@ -46,8 +43,8 @@ Both the batch serializer and the interactive **Floppy Regeneration Lab** (`Anal
 * **Mode 0 — Lossless / Raw Capture:** Preserves exact hardware-captured intervals at 150 MHz (6.67 ns/tick) without quantization.
 * **Mode 1 — Standard + Protection (Adaptive Fine Grid):** Automatically detects HD (`2/3/4 µs`) vs. DD (`4/6/8 µs`) media, maps pulses onto a high-resolution grid (**125 ns** for HD, **250 ns** for DD), selects the Top-15 populated timing nodes on the track, and isolates long fuzzy/non-flux intervals into a dedicated `UFF_DICT_WEAK_FLUX` symbol. **Preserves Rob Northen Copylock bit-shifts, variable-density sectors, and Long Tracks (>105,500 pulses/rev) while eliminating analog jitter.**
 * **Mode 2 — Standard Clustering (Ignore Protection):** Snaps transitions to canonical MFM/FM/GCR standards (`1.0` to `12.0 µs`, including C64 GCR speed zones at `3.25/3.50/3.75 µs`).
-* **Mode 3 — Personal table):** 
-* **Mode 4 — Automatic mode selection):** <br>
+* **Mode 3 — Personal table** 
+* **Mode 4 — Automatic mode selection** <br>
 Mode 1 is the default.
   
 
