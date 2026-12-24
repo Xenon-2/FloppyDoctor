@@ -30,7 +30,8 @@
 
 ![Special MFM test disk verified in HxD](docs/floppy_disk_test_dos_dd.png)
 
-6. Launch `FloppyDoctor_CE_XX.exe` to archive disks to `.UFF`, regenerate `.UFF` images losslessly, or export `.UFF` to `.SCP`.
+6. Once the floppy test passes, put the RP2350 back into `BOOTSEL` mode and flash `floppydoctor_CE_21.uf2`.
+7. Launch `floppydoctor_ce_21.exe` to archive disks to `.UFF`, regenerate `.UFF` images losslessly, or export `.UFF` to `.SCP`.
 
 ![FloppyDoctor CE Hardware Control Console](docs/console_read.png)
 
