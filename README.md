@@ -3,7 +3,7 @@
 > **Third-Party Protocol Modes Notice (`RealFloppy` Menu):** FloppyDoctor offers compatibility modes for other hardware/software protocols (accessible via the `RealFloppy` menu) strictly as a convenience and **is not intended to be a certified replacement** for those original boards or software tools. Users are free to use them at their own discretion, with **no express or implied guarantee** that these protocol implementations conform to the originals, as all firmware and software code has been written completely from scratch.
 >
 > **WinUAE Driver Acknowledgments:** Special thanks to **RobSmith** for **[FloppyBridge for FloppyDoctor](docs/floppybridge.png)**  which inspired the WinUAE driver integration.<br>
-> **WinUAE Driver is able to mount .UFF, .FFF, .MFF images and also protected floppy disks**  
+> **WinUAE Driver is able to mount .UFF, .FFF, .MFF images and also runs protected floppy disks**  
 
 DiY guide:
 - **[Hardware Wiring & Pinout Guide (RP2350 <-> 34-Pin Floppy)](docs/WIRING_PINOUT.md)**
@@ -17,9 +17,9 @@ Steps:<br>
  4- Launch "Full disk write and verify test" this will write a DD floppy disk that you can verify on a pc.<br>
  5- Read the floppy disk with an editor like HXD and compare the content and verify with  **[Written floppy](docs/floppy_disk_test_dos_dd.png)**<br>
 
-If is ok then your system is fully working, put Rp2350 on "bootsel" mode and paste "floppydoctor_CE_XX.uf2" on your device. <br>
+If it is ok then your system is fully working, put Rp2350 on "bootsel" mode and paste "floppydoctor_CE_XX.uf2" on your device. <br>
 
-Now you are ready to use FloppyDoctor.<br>
+Now you are ready to use FloppyDoctor with the application fFloppydoctor_CE_xx.exe ( see pictures in docs folder ).<br>
 
 Documents:  
 - **[Read the Technical Deep-Dive: .UFF Format, Batch Conversion & 10-Generation Regeneration Benchmarks](docs/ARCHITECTURE_AND_TESTS.md)**
