@@ -21,7 +21,7 @@
 > **Important power supply notice!**
 > Power the **RP2350** from the same power supply used for the floppy drive. To prevent back-powering and parasitic currents, modify the USB cable by cutting the positive (`+5V` / red) wire while leaving `D+`, `D-`, and `GND` connected.
 
-3. Put the RP2350 into `BOOTSEL` mode, copy `floppydoctor_provisioner.uf2`, then flash `FloppyDoctor_CE_XX.uf2`.
+3. Put the RP2350 into `BOOTSEL` mode and then flash `floppydoctor_provisioner.uf2`.
 4. Run `FloppyDoctor_Tester.exe` to verify every signal line and drive response.
 
 ![FloppyDoctor Hardware and Drive Tester](docs/floppydoctor_tester.png)
